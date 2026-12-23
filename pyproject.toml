@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "puppy-engine"
+version = "1.3.0"
+description = "小狗游戏引擎：2D 场景编辑、物理、示例游戏、3D 软件渲染（无广告）"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+puppy-engine = "enginecore.cli:main"
