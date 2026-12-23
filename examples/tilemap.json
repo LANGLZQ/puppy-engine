@@ -1,0 +1,220 @@
+{
+  "name": "瓦片大冒险",
+  "width": 960,
+  "height": 540,
+  "gravity": 1600.0,
+  "bg": "#87b7e8",
+  "mode": "platform",
+  "world_width": 1920,
+  "world_height": 0,
+  "tilemap": {
+    "tile_size": 40,
+    "rows": [
+      "................................................",
+      "................................................",
+      "................................................",
+      "..........C........C..........C.........C.......",
+      ".........###......###........###.......###......",
+      "................................................",
+      "................................................",
+      "..#####......#####......#####......#####.......",
+      ".............................................G..",
+      ".............................................G..",
+      ".....C.....C...........C.....C...........C..G..",
+      "################################################",
+      "################################################"
+    ],
+    "legend": {
+      "#": {
+        "kind": "platform",
+        "color": "#6b8e4e",
+        "name": "草地瓦片",
+        "autotile": "grass",
+        "variants": {
+          "top": {
+            "color": "#7fb35a",
+            "text": "▔"
+          },
+          "center": {
+            "color": "#55763c"
+          },
+          "left": {
+            "color": "#67914a"
+          },
+          "right": {
+            "color": "#67914a"
+          },
+          "bottom": {
+            "color": "#4a6633"
+          },
+          "top_left": {
+            "color": "#86bc62"
+          },
+          "top_right": {
+            "color": "#86bc62"
+          },
+          "single": {
+            "color": "#8fbf6a"
+          }
+        }
+      },
+      "C": {
+        "kind": "coin",
+        "color": "#ffd94d",
+        "text": "★",
+        "name": "金币瓦片"
+      },
+      "E": {
+        "kind": "enemy",
+        "color": "#e85454",
+        "text": "👾",
+        "name": "小怪瓦片"
+      },
+      "G": {
+        "kind": "goal",
+        "color": "#54c46a",
+        "text": "🏁",
+        "name": "终点瓦片"
+      }
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "type": "on_start"
+      },
+      "then": [
+        {
+          "type": "message",
+          "text": "收集金币，分数到 30 有奖励！"
+        }
+      ]
+    },
+    {
+      "when": {
+        "type": "score_at_least",
+        "value": 30
+      },
+      "then": [
+        {
+          "type": "add_lives",
+          "value": 1
+        },
+        {
+          "type": "message",
+          "text": "奖励：生命 +1"
+        },
+        {
+          "type": "burst",
+          "count": 30,
+          "color": "#54c46a"
+        }
+      ]
+    },
+    {
+      "when": {
+        "type": "every_seconds",
+        "seconds": 8
+      },
+      "then": [
+        {
+          "type": "burst",
+          "count": 10,
+          "color": "#ffffff"
+        }
+      ]
+    }
+  ],
+  "assets": {},
+  "pixel_mode": true,
+  "pixel_size": 4,
+  "camera_follow": true,
+  "resources": {},
+  "connections": [],
+  "entities": [
+    {
+      "id": "hero",
+      "name": "像素小狗",
+      "kind": "player",
+      "x": 40,
+      "y": 400,
+      "w": 40,
+      "h": 40,
+      "vx": 0.0,
+      "vy": 0.0,
+      "color": "#ffb84d",
+      "text": "🐶",
+      "shape": "rect",
+      "gravity": true,
+      "solid": false,
+      "sensor": false,
+      "speed": 260.0,
+      "jump": 620.0,
+      "patrol": 0.0,
+      "frames": [],
+      "frame_ms": 200,
+      "tags": [],
+      "image": "",
+      "pixels": [
+        ".XX....XX.",
+        ".XXXXXXXX.",
+        "XXOWXXWOXX",
+        "XXXXXXXXXX",
+        ".XXXXXXXX.",
+        "..X.XX.X..",
+        ".XX....XX."
+      ],
+      "palette": {
+        "X": "#ffb84d",
+        "O": "#222222",
+        "W": "#ffffff"
+      },
+      "components": [
+        "gravity",
+        "camera_target",
+        "pixel_sprite"
+      ],
+      "visible": true,
+      "tile_variant": "",
+      "animations": {},
+      "current_animation": "",
+      "parent_id": "",
+      "script": "",
+      "script_path": ""
+    },
+    {
+      "id": "title",
+      "name": "标题",
+      "kind": "text",
+      "x": 40,
+      "y": 30,
+      "w": 420,
+      "h": 40,
+      "vx": 0.0,
+      "vy": 0.0,
+      "color": "#ffffff",
+      "text": "瓦片大冒险：镜头跟随，走到最右边通关",
+      "shape": "rect",
+      "gravity": false,
+      "solid": false,
+      "sensor": false,
+      "speed": 260.0,
+      "jump": 620.0,
+      "patrol": 0.0,
+      "frames": [],
+      "frame_ms": 200,
+      "tags": [],
+      "image": "",
+      "pixels": [],
+      "palette": {},
+      "components": [],
+      "visible": true,
+      "tile_variant": "",
+      "animations": {},
+      "current_animation": "",
+      "parent_id": "",
+      "script": "",
+      "script_path": ""
+    }
+  ]
+}

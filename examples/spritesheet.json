@@ -1,0 +1,228 @@
+{
+  "name": "图集动画实验室",
+  "width": 960,
+  "height": 540,
+  "gravity": 1600.0,
+  "bg": "#87b7e8",
+  "mode": "platform",
+  "world_width": 0,
+  "world_height": 0,
+  "tilemap": {
+    "tile_size": 40,
+    "rows": [
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "........................",
+      "......C......C......G...",
+      "########################",
+      "########################"
+    ],
+    "legend": {
+      "#": {
+        "kind": "platform",
+        "color": "#6b8e4e",
+        "name": "草地",
+        "autotile": "grass",
+        "variants": {
+          "top": {
+            "color": "#7fb35a"
+          },
+          "center": {
+            "color": "#55763c"
+          }
+        }
+      },
+      "C": {
+        "kind": "coin",
+        "color": "#ffd94d",
+        "text": "★",
+        "name": "金币"
+      },
+      "G": {
+        "kind": "goal",
+        "color": "#54c46a",
+        "text": "🏁",
+        "name": "终点"
+      }
+    }
+  },
+  "rules": [
+    {
+      "when": {
+        "type": "on_start"
+      },
+      "then": [
+        {
+          "type": "message",
+          "text": "走路动画播放中，向右通关！"
+        }
+      ]
+    }
+  ],
+  "assets": {
+    "hero_sheet": {
+      "format": "ppm",
+      "width": 128,
+      "height": 32,
+      "data": "UDYKMTI4IDMyCjI1NQr/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQz/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/ny7/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3/uE3oiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQzoiQw=",
+      "frame_w": 32,
+      "frame_h": 32,
+      "cols": 4,
+      "rows": 1,
+      "frames": [
+        {
+          "index": 0,
+          "col": 0,
+          "row": 0,
+          "x": 0,
+          "y": 0,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "index": 1,
+          "col": 1,
+          "row": 0,
+          "x": 32,
+          "y": 0,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "index": 2,
+          "col": 2,
+          "row": 0,
+          "x": 64,
+          "y": 0,
+          "w": 32,
+          "h": 32
+        },
+        {
+          "index": 3,
+          "col": 3,
+          "row": 0,
+          "x": 96,
+          "y": 0,
+          "w": 32,
+          "h": 32
+        }
+      ],
+      "animations": {
+        "walk": {
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 8.0,
+          "loop": true
+        },
+        "idle": {
+          "frames": [
+            0
+          ],
+          "fps": 1.0,
+          "loop": true
+        }
+      }
+    }
+  },
+  "pixel_mode": false,
+  "pixel_size": 4,
+  "camera_follow": true,
+  "resources": {},
+  "connections": [],
+  "entities": [
+    {
+      "id": "hero",
+      "name": "小狗",
+      "kind": "player",
+      "x": 40,
+      "y": 392,
+      "w": 40,
+      "h": 48,
+      "vx": 0.0,
+      "vy": 0.0,
+      "color": "#ffb84d",
+      "text": "🐶",
+      "shape": "rect",
+      "gravity": true,
+      "solid": false,
+      "sensor": false,
+      "speed": 260.0,
+      "jump": 620.0,
+      "patrol": 0.0,
+      "frames": [],
+      "frame_ms": 200,
+      "tags": [],
+      "image": "hero_sheet",
+      "pixels": [],
+      "palette": {},
+      "components": [],
+      "visible": true,
+      "tile_variant": "",
+      "animations": {
+        "walk": {
+          "sheet": "hero_sheet",
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "fps": 8.0,
+          "loop": true,
+          "frame_w": 32,
+          "frame_h": 32,
+          "cols": 4
+        }
+      },
+      "current_animation": "walk",
+      "parent_id": "",
+      "script": "",
+      "script_path": ""
+    },
+    {
+      "id": "title",
+      "name": "标题",
+      "kind": "text",
+      "x": 300,
+      "y": 30,
+      "w": 420,
+      "h": 40,
+      "vx": 0.0,
+      "vy": 0.0,
+      "color": "#ffffff",
+      "text": "图集动画实验室：4 帧走路动画，P/Esc 暂停",
+      "shape": "rect",
+      "gravity": false,
+      "solid": false,
+      "sensor": false,
+      "speed": 260.0,
+      "jump": 620.0,
+      "patrol": 0.0,
+      "frames": [],
+      "frame_ms": 200,
+      "tags": [],
+      "image": "",
+      "pixels": [],
+      "palette": {},
+      "components": [],
+      "visible": true,
+      "tile_variant": "",
+      "animations": {},
+      "current_animation": "",
+      "parent_id": "",
+      "script": "",
+      "script_path": ""
+    }
+  ]
+}
